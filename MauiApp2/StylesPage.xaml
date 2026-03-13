@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp2.StylesPage"
+             Title="StylesPage">
+<!--    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Style TargetType="Button" x:Key="button">
+                <Setter  Property="BackgroundColor" Value="Cornsilk"></Setter>
+                <Setter  Property="TextColor" Value="Black"></Setter>
+                <Setter  Property="FontSize" Value="14"></Setter>
+                <Setter  Property="Padding" Value="5"></Setter>
+                <Setter  Property="Margin" Value="5"></Setter>
+            </Style>
+        </ResourceDictionary>
+    </ContentPage.Resources>-->
+    
+    
+    <!--<ScrollView>
+        <VerticalStackLayout>
+            <Button Style="{StaticResource button}" Text="btn 1"></Button>
+            <Button Style="{StaticResource button}" Text="btn 2"></Button>
+        </VerticalStackLayout>
+    </ScrollView> -->
+
+   <!-- <ContentPage.Resources>
+        <ResourceDictionary>
+            <Style TargetType="Button" x:Key="baseStyle">
+                <Style.Setters>
+                 
+                <Setter  Property="FontSize" Value="14"></Setter>
+                <Setter  Property="Padding" Value="5"></Setter>
+                <Setter  Property="Margin" Value="5"></Setter>
+                </Style.Setters>
+
+            </Style>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout>
+            <VerticalStackLayout.Resources>
+                <ResourceDictionary>
+                    <Style TargetType="Button" BasedOn="{StaticResource baseStyle}">
+                        <Style.Setters>
+                            <Setter Property="CornerRadius" Value="15"></Setter>
+                            <Setter Property="BackgroundColor" Value="coral"></Setter>
+                            <Setter Property="TextColor" Value="pink"></Setter>
+                        </Style.Setters>
+                    </Style>
+                </ResourceDictionary>
+            </VerticalStackLayout.Resources>
+            <Button Style="{StaticResource button}" Text="btn 1"></Button>
+            <Button Style="{StaticResource button}" Text="btn 2"></Button>
+        </VerticalStackLayout>
+        
+    </ScrollView>-->
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Style TargetType="Button" Class="RoundedButton">
+                <Style.Setters>
+                <Setter Property="FontSize" Value="14"></Setter>
+                <Setter Property="Padding" Value="5"></Setter>
+                <Setter Property="Margin" Value="5"></Setter>
+                <Setter Property="CornerRadius" Value="15"></Setter>
+                <Setter Property="BackgroundColor" Value="coral"></Setter>
+                <Setter Property="TextColor" Value="pink"></Setter>
+                </Style.Setters>
+            </Style>
+            <Style TargetType="Button" Class="SimpleButton">
+                <Style.Setters>
+                    <Setter Property="FontSize" Value="14"></Setter>
+                    <Setter Property="Padding" Value="5"></Setter>
+                    <Setter Property="Margin" Value="5"></Setter>
+                    <Setter Property="BackgroundColor" Value="DarkOrange"></Setter>
+                    <Setter Property="TextColor" Value="Cornsilk"></Setter>
+                </Style.Setters>
+            </Style>
+
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <ScrollView>
+        <VerticalStackLayout>
+            <Button Text="1 btn" StyleClass="RoundedButton"/>
+            <Button Text="2 btn" StyleClass="SimpleButton"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

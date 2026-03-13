@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ResourceDictionary xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp2.Resources.ExampleRes.MyResourses">
+    <x:String x:Key="hello">hiiiii!!!!!</x:String>
+    <Color x:Key="color">#77F</Color>
+    <x:Double x:Key="size">24</x:Double>
+    
+</ResourceDictionary>
